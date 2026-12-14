@@ -16,15 +16,9 @@
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
-    },
-    "./schema": "./dist/ad.schema.json"
+    }
   },
-  "files": [
-    "dist",
-    "skills",
-    "README.md",
-    "LICENSE"
-  ],
+  "files": ["dist", "skills", "README.md", "LICENSE"],
   "keywords": [
     "ad-library",
     "meta-ad-library",
