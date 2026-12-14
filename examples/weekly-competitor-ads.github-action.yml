@@ -1,0 +1,57 @@
+# Weekly competitor ad watch, as a GitHub Actions workflow.
+#
+# Copy this file to .github/workflows/ in your own repo and change the
+# advertiser names.
+#
+# Why this uses --provider socialfetch:
+# GitHub Actions runners use datacenter IP addresses. Ad libraries block
+# datacenter IPs much sooner than home connections, so the local provider
+# usually stops on the first or second request here. That isn't a bug in
+# adscope and retrying won't help. In CI you have two honest options:
+#
+#   1. Run the same `adscope watch` command from your own machine on a
+#      schedule (cron, launchd or Task Scheduler). Free, no key.
+#   2. Use the Social Fetch cloud provider, as below. It needs a
+#      SOCIALFETCH_API_KEY repository secret and spends credits on each run.
+#      adscope prints the credits it used at the end of the run.
+#
+# adscope only calls the cloud because this command passes
+# --provider socialfetch. A key on its own is never used.
+
+name: Weekly competitor ads
+
+on:
+  schedule:
+    - cron: "0 7 * * 1" # Mondays 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Snapshot and diff competitor ads
+        env:
+          SOCIALFETCH_API_KEY: ${{ secrets.SOCIALFETCH_API_KEY }}
+          ADSCOPE_NO_HINTS: "1"
+        run: |
+          npx -y adscope@latest watch "Competitor One" "Competitor Two" \
+            --dir ./ads \
+            --provider socialfetch
+
+      - name: Commit the new snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ads
+          git diff --cached --quiet || git commit -m "ads: weekly snapshot $(date -u +%F)"
+          git push
