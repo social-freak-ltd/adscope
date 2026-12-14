@@ -1,0 +1,48 @@
+name: Library changed
+description: An ad library changed its page and adscope can't read it (a schema drift error, or empty results where there should be ads).
+title: "[library changed] "
+labels: ["library-changed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ad libraries change their pages without notice. When that breaks adscope, it's our bug, and we aim to fix it within 48 hours.
+        A block (HTTP 429, Google's /sorry page, a captcha) is not a library change: those clear on their own after a while.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Library
+      options:
+        - Meta Ad Library
+        - Google Ads Transparency Center
+        - LinkedIn Ad Library
+        - TikTok Ad Library (cloud provider)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: adscope version
+      description: Output of `adscope --version`
+    validations:
+      required: true
+  - type: input
+    id: first-seen
+    attributes:
+      label: When did it start?
+      placeholder: 2026-12-14, worked the day before
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `adscope doctor`
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output with --verbose
+      description: Remove API keys and anything private.
+      render: text
+    validations:
+      required: true

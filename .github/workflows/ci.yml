@@ -1,0 +1,52 @@
+name: CI
+
+# Offline only: lint, types and tests against recorded fixtures.
+# CI never calls a live ad library (datacenter IPs get blocked, and the
+# result would depend on the runner, not the code) and never calls the
+# Social Fetch API.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+    env:
+      # Make sure nothing in the test run can reach the cloud provider.
+      SOCIALFETCH_API_KEY: ""
+      ADSCOPE_NO_HINTS: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+
+      - run: npm ci
+
+      - name: Biome (format and lint)
+        run: npx biome ci .
+
+      - name: Typecheck
+        run: npx tsc --noEmit
+
+      - name: Tests (fixtures only)
+        run: npx vitest run
+
+      - name: Build
+        run: npm run build
