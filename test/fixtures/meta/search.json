@@ -1,0 +1,54 @@
+{
+  "data": {
+    "ad_library_main": {
+      "search_results_connection": {
+        "edges": [
+          {
+            "node": {
+              "collated_results": [
+                {
+                  "ad_archive_id": "101",
+                  "is_active": true,
+                  "page_id": "501",
+                  "page_name": "Example Studio",
+                  "start_date": 1779174000,
+                  "end_date": 1797235200,
+                  "publisher_platform": [
+                    "FACEBOOK",
+                    "INSTAGRAM",
+                    "AUDIENCE_NETWORK",
+                    "MESSENGER",
+                    "THREADS"
+                  ],
+                  "snapshot": {
+                    "page_name": "Example Studio",
+                    "page_id": "501",
+                    "page_profile_uri": "https://facebook.com/501",
+                    "title": "New colours",
+                    "body": {
+                      "text": "Explore the collection"
+                    },
+                    "display_format": "IMAGE",
+                    "link_url": "https://example.com",
+                    "cta_text": "Visit",
+                    "cards": [],
+                    "images": [
+                      {
+                        "original_image_url": "https://example.com/one.jpg"
+                      }
+                    ],
+                    "videos": []
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "page_info": {
+          "end_cursor": "more-meta",
+          "has_next_page": true
+        }
+      }
+    }
+  }
+}

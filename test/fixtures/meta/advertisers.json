@@ -1,0 +1,15 @@
+{
+  "data": {
+    "ad_library_main": {
+      "typeahead_suggestions": {
+        "page_results": [
+          {
+            "name": "Example Studio",
+            "page_id": "501",
+            "verification": "BLUE_VERIFIED"
+          }
+        ]
+      }
+    }
+  }
+}
