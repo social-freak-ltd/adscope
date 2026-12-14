@@ -1,0 +1,47 @@
+{
+  "data": {
+    "query": "drinks",
+    "advertiserName": null,
+    "resolvedAdvertiserName": null,
+    "advertiserMatches": [],
+    "source": "tiktok_ads_library",
+    "ads": [
+      {
+        "id": "4001",
+        "title": "One sip and you're back.",
+        "brandName": "Example Drinks",
+        "cost": null,
+        "ctr": null,
+        "likeCount": null,
+        "industryKey": null,
+        "objective": null,
+        "url": "https://library.tiktok.com/ads/detail/?ad_id=4001",
+        "firstShownAt": "2026-11-13T00:00:00.000Z",
+        "lastShownAt": "2026-11-30T00:00:00.000Z",
+        "estimatedAudience": "1K-10K",
+        "video": {
+          "id": "v1",
+          "durationSeconds": null,
+          "coverUrl": "https://cdn.example/cover.image",
+          "width": 720,
+          "height": 1280,
+          "urls": {
+            "p360": null,
+            "p480": null,
+            "p540": "https://cdn.example/540.mp4",
+            "p720": "https://cdn.example/720.mp4",
+            "p1080": null
+          }
+        },
+        "advertiserBusinessId": null,
+        "format": "video",
+        "videos": [],
+        "imageUrls": [],
+        "category": "Food",
+        "moderation": { "auditStatus": "1", "rejectionReason": null }
+      }
+    ],
+    "page": { "nextCursor": null, "hasMore": false, "totalResultsEstimate": 1 }
+  },
+  "meta": { "requestId": "req_fixture", "creditsCharged": 3, "version": "v1" }
+}

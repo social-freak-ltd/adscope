@@ -1,0 +1,35 @@
+{
+  "data": {
+    "lookupStatus": "found",
+    "ads": [
+      {
+        "advertiserId": "AR2001",
+        "creativeId": "CR1001",
+        "format": "image",
+        "adUrl": "https://adstransparency.google.com/advertiser/AR2001/creative/CR1001",
+        "advertiserName": "Example Shoes Inc.",
+        "domain": "shoes.example",
+        "imageUrl": null,
+        "firstShown": "2026-03-11T17:08:22.000Z",
+        "lastShown": "2026-05-04T17:59:12.000Z",
+        "overallImpressions": { "min": 3000, "max": 4000 },
+        "creativeRegions": [{ "regionCode": "CA", "regionName": "Canada" }],
+        "variations": [
+          {
+            "destinationUrl": "https://shoes.example/run",
+            "headline": "Made to move",
+            "description": "A refined fit.",
+            "allText": null,
+            "imageUrl": null,
+            "images": [],
+            "visibleUrl": "shoes.example",
+            "youtubeUrl": null
+          }
+        ]
+      }
+    ],
+    "adsEstimate": 20000,
+    "page": { "nextCursor": null, "hasMore": false }
+  },
+  "meta": { "requestId": "req_fixture", "creditsCharged": 25, "version": "v1" }
+}

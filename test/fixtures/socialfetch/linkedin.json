@@ -1,0 +1,46 @@
+{
+  "data": {
+    "ads": [
+      {
+        "id": "3001",
+        "url": "https://www.linkedin.com/ad-library/detail/3001",
+        "description": "Start building a plan for your team.",
+        "headline": "Read the guide",
+        "adType": "Single Image Ad",
+        "creativeType": "SPONSORED_STATUS_UPDATE",
+        "poster": "Example Software",
+        "posterTitle": "Promoted",
+        "promotedBy": null,
+        "advertiser": {
+          "name": "Example Software",
+          "pageUrl": "https://www.linkedin.com/company/3185",
+          "logoUrl": "https://cdn.example/logo.png"
+        },
+        "targeting": {
+          "language": "Targeting includes English",
+          "location": "Targeting includes Portugal, Spain",
+          "company": null,
+          "audience": "Inclusion and exclusion targeting applied"
+        },
+        "creative": {
+          "imageUrl": "https://cdn.example/ad.png",
+          "videoUrl": null,
+          "carouselImageUrls": [],
+          "cta": null,
+          "destinationUrl": "https://software.example/guide"
+        },
+        "duration": {
+          "label": "Ran from Apr 1, 2025 to Apr 3, 2025",
+          "startedAt": "2025-04-01T00:00:00.000Z",
+          "endedAt": "2025-04-03T00:00:00.000Z"
+        },
+        "impressions": {
+          "total": "5k-10k",
+          "byCountry": [{ "country": "Portugal", "share": "100%" }]
+        }
+      }
+    ],
+    "page": { "nextCursor": null, "hasMore": false, "totalResults": 1 }
+  },
+  "meta": { "requestId": "req_fixture", "creditsCharged": 3, "version": "v1" }
+}

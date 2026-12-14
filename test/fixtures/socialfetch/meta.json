@@ -1,0 +1,105 @@
+{
+  "data": {
+    "lookupStatus": "found",
+    "ads": [
+      {
+        "id": "1001",
+        "adId": null,
+        "url": "https://www.facebook.com/ads/library?id=1001",
+        "page": {
+          "id": "2001",
+          "name": "Example Shoes",
+          "url": "https://www.facebook.com/exampleshoes/",
+          "isDeleted": false,
+          "profilePictureUrl": null,
+          "likeCount": 0,
+          "categories": ["Sportswear store"]
+        },
+        "campaign": { "collationId": null, "collationCount": null },
+        "isActive": true,
+        "publisherPlatforms": ["FACEBOOK", "INSTAGRAM"],
+        "startedAt": "2026-11-11T08:00:00.000Z",
+        "endedAt": "2026-12-14T08:00:00.000Z",
+        "categories": ["UNKNOWN"],
+        "countries": [],
+        "impressions": { "text": null, "index": -1 },
+        "spend": { "amount": "€100-€499", "currency": "EUR" },
+        "creative": {
+          "bodyText": "Shoes for long days.",
+          "title": "Run further",
+          "caption": "shoes.example",
+          "linkUrl": "https://shoes.example/run",
+          "linkDescription": null,
+          "callToAction": "Shop now",
+          "callToActionType": "SHOP_NOW",
+          "displayFormat": "VIDEO",
+          "images": [],
+          "videos": [
+            {
+              "hdUrl": "https://cdn.example/hd.mp4",
+              "sdUrl": "https://cdn.example/sd.mp4",
+              "previewImageUrl": "https://cdn.example/preview.jpg"
+            }
+          ],
+          "cards": []
+        },
+        "brandedContent": null,
+        "euTransparency": {
+          "totalReach": 12000,
+          "ageRange": { "min": 18, "max": 65 },
+          "gender": "Women",
+          "locations": [
+            { "name": "France", "type": "countries", "isExcluded": false },
+            { "name": "Spain", "type": "countries", "isExcluded": false },
+            { "name": "Italy", "type": "countries", "isExcluded": true }
+          ],
+          "payers": []
+        }
+      },
+      {
+        "id": "1002",
+        "adId": null,
+        "url": null,
+        "page": { "id": "2001", "name": "Example Shoes", "url": null },
+        "isActive": false,
+        "publisherPlatforms": [],
+        "startedAt": "2026-11-01T00:00:00.000Z",
+        "endedAt": "2026-11-30T00:00:00.000Z",
+        "categories": [],
+        "countries": [],
+        "spend": null,
+        "creative": {
+          "bodyText": null,
+          "title": null,
+          "caption": null,
+          "linkUrl": null,
+          "callToAction": null,
+          "displayFormat": "CAROUSEL",
+          "images": [],
+          "videos": [],
+          "cards": [
+            {
+              "title": "Card one",
+              "body": "First",
+              "caption": null,
+              "linkUrl": "https://shoes.example/1",
+              "imageUrl": "https://cdn.example/1.jpg",
+              "videoUrl": null
+            },
+            {
+              "title": "Card two",
+              "body": "Second",
+              "caption": null,
+              "linkUrl": "https://shoes.example/2",
+              "imageUrl": "https://cdn.example/2.jpg",
+              "videoUrl": null
+            }
+          ]
+        },
+        "brandedContent": null
+      }
+    ],
+    "page": { "nextCursor": null, "hasMore": false }
+  },
+  "meta": { "requestId": "req_fixture", "creditsCharged": 3, "version": "v1" }
+}
