@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "bin": {
-    "adscope": "./dist/cli.js"
+    "adscope": "dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -33,7 +33,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/social-freak-ltd/adscope.git"
+    "url": "git+https://github.com/social-freak-ltd/adscope.git"
   },
   "homepage": "https://github.com/social-freak-ltd/adscope#readme",
   "bugs": {
