@@ -28,7 +28,6 @@ jobs:
     env:
       # Make sure nothing in the test run can reach the cloud provider.
       SOCIALFETCH_API_KEY: ""
-      ADSCOPE_NO_HINTS: "1"
     steps:
       - uses: actions/checkout@v4
 
